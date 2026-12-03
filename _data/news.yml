@@ -1,16 +1,16 @@
-# Newest first. `text` supports Markdown (**bold**, [link](url)).
+# Newest first. `text` supports Markdown (**bold**, [link](url)). If a text starts with * (e.g. **bold**), wrap the whole text in "double quotes".
 - date: 11/2026
-  text: **[AAAWorld](https://arxiv.org/abs/2611.38800)** is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!
+  text: "**[AAAWorld](https://arxiv.org/abs/2611.38800)** is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!"
 - date: 11/2026
-  text: **[When the World Is the Test Suite](https://arxiv.org/abs/2611.22291)** is released on arXiv.
+  text: "**[When the World Is the Test Suite](https://arxiv.org/abs/2611.22291)** is released on arXiv."
 - date: 10/2026
-  text: **[Toward Recursive Self-Improvement in Physical AI](https://arxiv.org/abs/2610.29677)** is released on arXiv.
+  text: "**[Toward Recursive Self-Improvement in Physical AI](https://arxiv.org/abs/2610.29677)** is released on arXiv."
 - date: 10/2026
-  text: **[VitronEdit](https://arxiv.org/abs/2610.27049)** is released on arXiv.
+  text: "**[VitronEdit](https://arxiv.org/abs/2610.27049)** is released on arXiv."
 - date: 09/2026
-  text: **[Omni-IO Skills](https://arxiv.org/abs/2609.31847)** is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!
+  text: "**[Omni-IO Skills](https://arxiv.org/abs/2609.31847)** is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!"
 - date: 09/2026
-  text: **[AI for Game](https://arxiv.org/abs/2609.16679)** survey is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!
+  text: "**[AI for Game](https://arxiv.org/abs/2609.16679)** survey is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!"
 - date: 04/2026
   text: I get the **CS PhD** offer from **NUS**!
 - date: 04/2026
