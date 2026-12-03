@@ -1,0 +1,24 @@
+{% assign pub = include.pub %}
+<article class="pub{% if pub.first_author %} is-first{% endif %}">
+  <div class="pub-thumb">
+    {% if pub.image %}
+    <img src="{{ pub.image | remove_first: './' | prepend: '/' | relative_url }}" alt="{{ pub.title | strip_html | escape }}" loading="lazy">
+    {% endif %}
+  </div>
+  <div class="pub-body">
+    <h4 class="pub-title">
+      {% if pub.star %}<span class="pub-star" title="Representative work">★</span>{% endif %}
+      {% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
+    </h4>
+    <div class="pub-authors">{{ pub.authors }}</div>
+    <div class="pub-meta">
+      {% if pub.venue %}<span class="pub-venue">{{ pub.venue }}</span>{% endif %}
+      {% if pub.award %}<span class="pub-award">{{ pub.award }}</span>{% endif %}
+      {% if pub.pdf %}<a class="pub-btn" href="{{ pub.pdf }}" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i>PDF</a>{% endif %}
+      {% if pub.code %}<a class="pub-btn" href="{{ pub.code }}" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>{% endif %}
+      {% if pub.page %}<a class="pub-btn" href="{{ pub.page }}" target="_blank" rel="noopener"><i class="fas fa-globe"></i>Page</a>{% endif %}
+      {% if pub.bibtex %}<a class="pub-btn" href="{{ pub.bibtex }}" target="_blank" rel="noopener"><i class="fas fa-quote-right"></i>BibTeX</a>{% endif %}
+      {% if pub.topic %}<span class="pub-topic">{{ pub.topic }}</span>{% endif %}
+    </div>
+  </div>
+</article>

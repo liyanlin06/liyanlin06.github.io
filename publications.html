@@ -1,0 +1,32 @@
+---
+layout: default
+title: Publications
+page_id: publications
+permalink: /publications/
+---
+{% assign pubs = site.data.publications.main %}
+
+<section class="section pubpage-head">
+  <h1 class="section-title">Publications</h1>
+
+  <div class="pub-toolbar">
+    <p class="section-note">* Equal contribution · # Corresponding author · ★ Representative work</p>
+    <div class="pub-filter" role="tablist">
+      <button class="is-active" data-filter="all">All</button>
+      <button data-filter="first">First-author</button>
+    </div>
+  </div>
+</section>
+
+{% assign sorted = pubs | sort: "date" | reverse %}
+{% assign years = "" | split: "" %}
+{% for pub in sorted %}{% assign y = pub.date | slice: 0, 4 %}{% unless years contains y %}{% assign years = years | push: y %}{% endunless %}{% endfor %}
+
+{% for y in years %}
+<section class="section pub-group" id="pub-{{ y }}">
+  <h3 class="group-title">{{ y }}</h3>
+  <div class="card pub-list">
+    {% for pub in sorted %}{% assign py = pub.date | slice: 0, 4 %}{% if py == y %}{% include pub_item.html pub=pub %}{% endif %}{% endfor %}
+  </div>
+</section>
+{% endfor %}

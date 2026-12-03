@@ -1,83 +1,166 @@
+# ---------------------------------------------------------------
+# Publications
+#
+# Fields
+#   title, authors, conference      : as before (authors may contain HTML)
+#   short        : short name used in the stats bar on the Pub page
+#   venue        : short badge shown in blue, e.g. "CVPR 2026"
+#   venue_group  : used for the stats bar on the Pub page, e.g. "CVPR"
+#   award        : optional highlight shown in red, e.g. "HF Daily Paper #1"
+#   first_author : true  -> also listed under "Selected Publications" on the homepage
+#   home_order   : position in "Selected Publications" (1 = first)
+#   star         : true  -> shows a ★ before the title
+#   date         : YYYY-MM (or YYYY-MM-DD), used to sort the Pub page (newest first) and group it by year
+#   topic        : short italic tag on the right of each entry
+#   pdf / code / page / bibtex : optional links
+#   image        : optional thumbnail
+# ---------------------------------------------------------------
+
 main:
-
-  - title: "Omni-IO Skills: Harnessing Your Agent Omni-Native"
-    authors: <strong>Yanlin Li</strong>, Mingyang Hao, Shengqiong Wu, Hao Fei#, Mong-Li Lee, Wynne Hsu
-    conference_short: "HF Daily Paper #1"
+  - title: "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?"
+    short: AAAWorld
+    date: "2026-11-28"
+    authors: Pengfei Zhou*, Yixing Ma*, Weidong Tang*, Hexin Wang*, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, <strong>Yanlin Li</strong>, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan Chen, Bin Xu, Yingxuan Ren, Xiaoda Yang, Yuhui Xie, Jianye Pang, Siyao Wang, Chongbin Yu, Siyuan Ma, Jiachen Luo, Jiaqi Lang, Run Liu, Longtao Wu, Shusheng Li, Zeyu Yan, Da Peng, Xiao Cui, Zhaokai Wang, Mingyang Wang, Suhan Duan, Anqi Li, Jiangming Wang, Yixu Huang, Lekang Jiang, Yaxi Qu, Wentong Zhao, Chunlin Liu, Mo Zhang, Shengrui Han, Xinfeng Yang, Ruilin Tang, Zhenglin Wan, Yeying Jin, Kaipeng Zhang, Wangbo Zhao#, Yang You#
+    venue: arXiv 2026
+    venue_group: Preprint
+    award: "HF Daily Paper #1"
     conference: arXiv, 2026
-    pdf: https://arxiv.org/abs/2609.31847
-    code: https://github.com/any2any-mllm/Omni-IO-Skill
-    image: ./assets/img/publications_img/omni-io-skills.png
+    pdf: https://arxiv.org/abs/2611.38800
+    page: https://bench.cardinal-agi.com/aaaworld
+    image: ./assets/img/publications_img/aaaworld.jpg
+    topic: AI for Games
 
-
-  - title: "UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark"
-    authors: <strong>Yanlin Li</strong>, Minghui Guo, Kaiwen Zhang, Shize Zhang, Yiran Zhao, Haodong Li, Congyue Zhou, Weijie Zheng, Yushen Yan, Shengqiong Wu, Wei Ji, Lei Cui, Furu Wei, Hao Fei#, Mong-Li Lee, Wynne Hsu
-    conference_short: CVPR 2026
-    conference: The IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2026. <strong>(CCF-A)</strong>
-    pdf: https://arxiv.org/abs/2603.05075
-    code: https://github.com/liyanlin06/UniM
-    page: https://any2any-mllm.github.io/unim/
-    image: ./assets/img/publications_img/UniM.png
-
-
-  - title: "MIST: Towards Multi-dimensional Implicit Bias Evaluation of LLMs for Theory of Mind"
-    authors: <strong>Yanlin Li</strong>, Hao Liu, Huimin Liu, Kun Wang, Yinwei Wei, Yupeng Hu#
-    conference_short: CogSci 2026
-    conference: The Generative AI and ToM in Communicating Agent Workshop @ IJCAI 2025 & The Annual Meeting of the Cognitive Science Society <strong>(CogSci)</strong>, 2026 <strong>(CCF-B)</strong>
-    pdf: https://escholarship.org/content/qt5bz4119n/qt5bz4119n.pdf
-    # code: https://github.com/xieyaxiongfly/SWAN_src_AP
-    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    image: ./assets/img/publications_img/mist.png
-
-
-  - title: "KD-Eye: Lightweight Pupil Segmentation For Eye Tracking on VR Headsets via Knowledge Distillation"
-    authors: <strong>Yanlin Li</strong>, Ning Chen, Guangrong Zhao, Yiran Shen#
-    conference_short: WASA 2024
-    conference: The International Conference on Wireless Artificial Intelligent Computing Systems and Applications <strong>(WASA)</strong>, 2024. <strong>(CCF-C)</strong>
-    pdf: https://link.springer.com/chapter/10.1007/978-3-031-71464-1_18
-    image: ./assets/img/publications_img/KD-Eye.png
-
-
-  - title: "VitronEdit: Universal Visual Editing across Images, Videos, and 3D Scenes"
-    authors: Jing Wang*, <strong>Yanlin Li</strong>*, Mong-Li Lee, Wynne Hsu, Shengqiong Wu#, Hao Fei#
-    conference_short: "Preprint"
+  - title: "When the World Is the Test Suite: Agentic Intelligence for the Physical World"
+    short: PhysicalWorldAgent
+    date: "2026-11-17"
+    authors: Kaixin Li, Meng Luo, <strong>Yanlin Li</strong>, Yuchen Tian, Xiang Liu, Xiangru Jian, Yan Yang, Zhiheng Xi, Yang Zhang, Ziyang Luo, Mingfei Cheng, Hongzhan Lin#
+    venue: arXiv 2026
+    venue_group: Preprint
     conference: arXiv, 2026
-    pdf: https://arxiv.org/abs/2610.27049
-    code: https://github.com/Vitron-LLM/VitronEdit-Code
-    page: https://vitron-llm.github.io/VitronEdit/
-    image: ./assets/img/publications_img/vitronedit.png
-
-
-  - title: "AI for Games in the Foundation Model Era"
-    authors: Meng Luo, <strong>Yanlin Li</strong>, Hao Li, Hongzhan Lin#, Pengfei Zhou, Tianjie Ju, Ran Zhang, Yeying Jin, Mong-Li Lee, Wynne Hsu
-    conference_short: "HF Daily Paper #2"
-    conference: arXiv, 2026
-    pdf: https://arxiv.org/abs/2609.16679
-    code: https://github.com/Eurekaleo/awesome-ai-for-games
-    page: https://eurekaleo.github.io/awesome-ai-for-games/
-    image: ./assets/img/publications_img/ai4game.png
-
+    pdf: https://arxiv.org/abs/2611.22291
+    code: https://github.com/PhysicalWorldAgent/Awesome-PhysicalWorldAgent
+    page: https://physicalworldagent.github.io
+    image: ./assets/img/publications_img/physworld.jpg
+    topic: Physical AI Agents
   - title: "Toward Recursive Self-Improvement in Physical AI"
+    short: Physical2RSI
+    date: "2026-10"
     authors: Meng Luo, Zechen Bai, Shanqing Xu, <strong>Yanlin Li</strong>, Kaixin Li, Mengchen Qian, Weifeng Lu, Ran Zhang, Yingtian Zou, Ziyang Luo, Wei Chen, Hongzhan Lin#
-    conference_short: "Preprint"
+    venue: arXiv 2026
+    venue_group: Preprint
     conference: arXiv, 2026
     pdf: https://arxiv.org/abs/2610.29677
     code: https://github.com/Physical2RSI/Awesome-Physical2RSI
     page: https://physical2rsi.github.io/
     image: ./assets/img/publications_img/physical2rsi.webp
+    topic: Physical AI Agents
 
-  - title: "Evaluating MLLMs with Multimodal Multi-image Reasoning Benchmark"
-    authors: Ziming Cheng, Binru Xu, Lisheng Gong, Zuhe Song, ..., <strong>Yanlin Li</strong>, ..., Xiaojie Wang, Fangxiang Feng
-    conference_short: Preprint
-    conference: arXiv, 2025
-    pdf: https://arxiv.org/abs/2506.04280
-    # code: https://github.com/xieyaxiongfly/SWAN_src_AP
-    # page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    image: ./assets/img/publications_img/mmrb.png
+  - title: "VitronEdit: Universal Visual Editing across Images, Videos, and 3D Scenes"
+    short: VitronEdit
+    home_order: 3
+    date: "2026-10"
+    authors: Jing Wang*, <strong>Yanlin Li</strong>*, Mong-Li Lee, Wynne Hsu, Shengqiong Wu#, Hao Fei#
+    venue: arXiv 2026
+    venue_group: Preprint
+    conference: arXiv, 2026
+    pdf: https://arxiv.org/abs/2610.27049
+    code: https://github.com/Vitron-LLM/VitronEdit-Code
+    page: https://vitron-llm.github.io/VitronEdit/
+    image: ./assets/img/publications_img/vitronedit.png
+    first_author: true
+    topic: Unified Multimodal Models
 
+  - title: "Omni-IO Skills: Harnessing Your Agent Omni-Native"
+    short: Omni-IO Skills
+    home_order: 1
+    date: "2026-09"
+    authors: <strong>Yanlin Li</strong>, Mingyang Hao, Shengqiong Wu, Hao Fei#, Mong-Li Lee, Wynne Hsu
+    venue: arXiv 2026
+    venue_group: Preprint
+    award: "HF Daily Paper #1"
+    conference: arXiv, 2026
+    pdf: https://arxiv.org/abs/2609.31847
+    code: https://github.com/any2any-mllm/Omni-IO-Skill
+    image: ./assets/img/publications_img/omni-io-skills.png
+    first_author: true
+    star: true
+    topic: Unified Multimodal Models
+
+  - title: "AI for Games in the Foundation Model Era"
+    short: AI for Games
+    date: "2026-09"
+    authors: Meng Luo, <strong>Yanlin Li</strong>, Hao Li, Hongzhan Lin#, Pengfei Zhou, Tianjie Ju, Ran Zhang, Yeying Jin, Mong-Li Lee, Wynne Hsu
+    venue: arXiv 2026
+    venue_group: Preprint
+    award: "HF Daily Paper #1"
+    conference: arXiv, 2026
+    pdf: https://arxiv.org/abs/2609.16679
+    code: https://github.com/Eurekaleo/awesome-ai-for-games
+    page: https://eurekaleo.github.io/awesome-ai-for-games/
+    image: ./assets/img/publications_img/ai4game.png
+    topic: AI for Games
+
+  - title: "MIST: Towards Multi-dimensional Implicit Bias Evaluation of LLMs for Theory of Mind"
+    short: MIST
+    home_order: 4
+    date: "2026-04"
+    authors: <strong>Yanlin Li</strong>, Hao Liu, Huimin Liu, Kun Wang, Yinwei Wei, Yupeng Hu#
+    venue: CogSci 2026
+    venue_group: CogSci
+    conference: The Generative AI and ToM in Communicating Agent Workshop @ IJCAI 2025 & The Annual Meeting of the Cognitive Science Society <strong>(CogSci)</strong>, 2026 <strong>(CCF-B)</strong>
+    pdf: https://escholarship.org/content/qt5bz4119n/qt5bz4119n.pdf
+    image: ./assets/img/publications_img/mist.png
+    first_author: true
+    topic: Trustworthy AI
+
+  - title: "UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark"
+    short: UniM
+    home_order: 2
+    date: "2026-03"
+    authors: <strong>Yanlin Li</strong>, Minghui Guo, Kaiwen Zhang, Shize Zhang, Yiran Zhao, Haodong Li, Congyue Zhou, Weijie Zheng, Yushen Yan, Shengqiong Wu, Wei Ji, Lei Cui, Furu Wei, Hao Fei#, Mong-Li Lee, Wynne Hsu
+    venue: CVPR 2026
+    venue_group: CVPR
+    conference: The IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2026. <strong>(CCF-A)</strong>
+    pdf: https://arxiv.org/abs/2603.05075
+    code: https://github.com/liyanlin06/UniM
+    page: https://any2any-mllm.github.io/unim/
+    image: ./assets/img/publications_img/UniM.png
+    first_author: true
+    star: true
+    topic: Unified Multimodal Models
 
   - title: "The ACM Multimedia 2025 Grand Challenge of Truthful and Responsible Multimodal Learning"
+    short: ResMM Challenge
+    date: "2025-10"
     authors: Xudong Han, Kai Liu, <strong>Yanlin Li</strong>, Hao Li, Zheng Wang
-    conference_short: GC@ACM MM 2025
+    venue: ACM MM 2025 GC
+    venue_group: ACM MM
     conference: Grand Challenge @ The 33nd ACM International Conference on Multimedia <strong>(ACM MM)</strong>, 2025
     pdf: https://dl.acm.org/doi/10.1145/3746027.3762048
     image: ./assets/img/publications_img/trml.png
+    topic: Trustworthy AI
+
+  - title: "Evaluating MLLMs with Multimodal Multi-image Reasoning Benchmark"
+    short: MMRB
+    date: "2025-06"
+    authors: Ziming Cheng, Binrui Xu, Lisheng Gong, Zuhe Song, Tianshuo Zhou, Shiqi Zhong, Siyu Ren, Mingxiang Chen, Xiangchao Meng, Yuxin Zhang, <strong>Yanlin Li</strong>, Lei Ren, Wei Chen, Zhiyuan Huang, Mingjie Zhan, Xiaojie Wang, Fangxiang Feng
+    venue: arXiv 2025
+    venue_group: Preprint
+    conference: arXiv, 2025
+    pdf: https://arxiv.org/abs/2506.04280
+    code: https://github.com/LesterGong/MMRB
+    image: ./assets/img/publications_img/mmrb.png
+    topic: Multimodal Learning
+
+  - title: "KD-Eye: Lightweight Pupil Segmentation For Eye Tracking on VR Headsets via Knowledge Distillation"
+    short: KD-Eye
+    home_order: 5
+    date: "2024-05"
+    authors: <strong>Yanlin Li</strong>, Ning Chen, Guangrong Zhao, Yiran Shen#
+    venue: WASA 2024
+    venue_group: WASA
+    conference: The International Conference on Wireless Artificial Intelligent Computing Systems and Applications <strong>(WASA)</strong>, 2024. <strong>(CCF-C)</strong>
+    pdf: https://link.springer.com/chapter/10.1007/978-3-031-71464-1_18
+    image: ./assets/img/publications_img/KD-Eye.png
+    first_author: true
+    topic: Trustworthy AI

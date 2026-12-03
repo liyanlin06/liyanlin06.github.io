@@ -1,59 +1,55 @@
 
-# Basic Information 
+# Basic Information
 title: Yanlin Li
+name_zh: 李岩霖   # shown as an SVG in STKaiti (_includes/name-zh.svg); delete this line to hide it
 position: Ph.D. Student in CS
 affiliation: National University of Singapore
+affiliation_link: https://nus.edu.sg/
 email: yanlin.li (at) u.nus.edu
+email_address: yanlin.li@u.nus.edu
+
+# Two short "role" blocks shown under the name on the homepage
+roles:
+  - label: Ph.D. Student
+    org: Department of Computer Science
+    url: https://www.comp.nus.edu.sg/cs/
 
 # Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: Yanlin Li SDU NUS 山东大学 新加坡国立大学 李岩霖
 description: Personal homepage of Yanlin Li
 canonical: https://liyanlin06.github.io/
 
-# Links 
+# Links
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=YOcLsPMAAAAJ&hl=en
-cv_link: ./assets/files/CV20261111.pdf
+cv_link: ./assets/files/CV20261203.pdf
 github_link: https://github.com/liyanlin06/
 twitter: https://x.com/Yanlin_Li06
-# wechat_link: ./assets/img/wechat.jpg
+# QR codes: shown in a pop-up when the WeChat / RedNote button is clicked.
+# Put the images in assets/img/qr/ and uncomment the lines.
+wechat_qr: ./assets/img/qr/wechat.jpg
+rednote_qr: ./assets/img/qr/rednote.jpg
+rednote_link: https://www.xiaohongshu.com/user/profile/61cedc37000000001f03eb5c   # if set, RedNote opens this page directly instead of the QR pop-up
 # linkedin: https://www.linkedin.cn/in/yanlin-li-2b411826b/
 
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/profile/me3.jpg
+# Images
+avatar: ./assets/img/profile/me3.jpg   # other photo: me4.jpg
 favicon: ./assets/img/fullcolorlogo_v.jpg
 favicon_dark: ./assets/img/fullcolorlogo_v.jpg
 
 # Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
-
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
-auto_dark_mode: true
-
-# Font
-# You can use this option to choose between Serif or Sans Serif fonts.
-font: "Serif" # or "Sans Serif"
 
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
 google_analytics: UA-111540567-4
 
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
-remote_theme: yaoyao-liu/minimal-light
+markdown: kramdown
 
 # The following files will be removed from the generated website.
 exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
-  - README_zh_Hans.md
-  - README_zh_Hant.md
-  - README_de.md
   - LICENSE
-  - minimal-light.gemspec
   - html_source_file/

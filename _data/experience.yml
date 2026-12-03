@@ -1,0 +1,44 @@
+# One combined timeline: education on top, research positions below.
+# start / end use YYYY-MM (end: present for ongoing). Positions are placed
+# automatically under the education stage(s) they overlap with.
+education:
+  - school: Shandong University
+    logo: ./assets/img/logos/sdu.svg
+    degree: B.Eng. in Software Engineering
+    detail: School of Software
+    start: 2020-09
+    end: 2024-06
+    url: https://www.sdu.edu.cn/
+  - school: National University of Singapore
+    logo: ./assets/img/logos/nus.svg
+    logo_wide: true
+    degree: M.Comp. (AI Specialization)
+    detail: School of Computing
+    start: 2024-08
+    end: 2026-06
+    url: https://www.comp.nus.edu.sg/
+  - school: National University of Singapore
+    logo: ./assets/img/logos/nus.svg
+    logo_wide: true
+    degree: Ph.D. in Computer Science
+    detail: School of Computing · advised by Prof. Mong-Li Lee & Prof. Wynne Hsu
+    start: 2026-08
+    end: present
+    url: https://www.comp.nus.edu.sg/
+
+positions:
+  - org: CTIC, NUS
+    logo: ./assets/img/logos/ctic.png
+    logo_wide: true
+    url: https://ctic.nus.edu.sg/
+    role: Research Assistant
+    start: 2024-12
+    end: present
+    desc: Centre for Trusted Internet and Community. Advised by Prof. Mong-Li Lee and Prof. Wynne Hsu.
+  - org: IGIP Lab, SDU
+    logo: ./assets/img/logos/igip.svg
+    url: https://igiplab.com/
+    role: Research Assistant
+    start: 2022-10
+    end: 2024-06
+    desc: Intelligent Graphics & Image Processing Lab. Advised by Prof. Yiran Shen.

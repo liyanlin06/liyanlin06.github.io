@@ -1,0 +1,35 @@
+# Newest first. `text` supports Markdown (**bold**, [link](url)).
+- date: 11/2026
+  text: Our **[AAAWorld](https://arxiv.org/abs/2611.38800)** is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!
+- date: 11/2026
+  text: Our **[When the World Is the Test Suite](https://arxiv.org/abs/2611.22291)** is released on arXiv.
+- date: 10/2026
+  text: Our **[Toward Recursive Self-Improvement in Physical AI](https://arxiv.org/abs/2610.29677)** is released on arXiv.
+- date: 10/2026
+  text: Our **[VitronEdit](https://arxiv.org/abs/2610.27049)** is released on arXiv.
+- date: 09/2026
+  text: Our **[Omni-IO Skills](https://arxiv.org/abs/2609.31847)** is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!
+- date: 09/2026
+  text: Our **[AI for Game](https://arxiv.org/abs/2609.16679)** survey is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!
+- date: 04/2026
+  text: I get the **CS PhD** offer from **NUS**!
+- date: 04/2026
+  text: Our CVPR 2026 paper UniM will be presented at **VALSE 2026**. See you in Wuhan!
+- date: 04/2026
+  text: One paper has been accepted by **CogSci 2026** (CCF-B).
+- date: 02/2026
+  text: One paper has been accepted by **CVPR 2026** (CCF-A).
+- date: 07/2025
+  text: One paper has been accepted by **ToMLLM@IJCAI 2025**.
+- date: 01/2025
+  text: I join CTIC@NUS as a research assistant, advised by Dr. Hao Fei, Prof. Mong-Li Lee and Prof. Wynne Hsu.
+- date: 08/2024
+  text: I am honored to be awarded the **NUS GRTII Master's Scholarship** (SGD 45,000).
+- date: 05/2024
+  text: One paper has been accepted by **WASA 2024** (CCF-C).
+- date: 05/2024
+  text: I am honored to be the **Meritorious Winner** in The Interdisciplinary Contest in Modeling (ICM). Thanks to my collaborators.
+- date: 01/2024
+  text: I am glad to be selected an **outstanding graduate (undergraduate)** of Shandong University.
+- date: 10/2022
+  text: I join AIoT@SDU as a research assistant, advised by Prof. Yiran Shen.

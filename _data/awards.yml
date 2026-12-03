@@ -1,0 +1,37 @@
+# logo: small icon shown on the left of each award card
+- title: NUS Research Scholarship
+  org: SoC, NUS
+  date: 08/2026
+  logo: ./assets/img/logos/nus.svg
+- title: NUS GRTII Master's Scholarship (SGD 45,000) (voluntarily declined)
+  org: NUS GRTII
+  date: 08/2024
+  logo: ./assets/img/logos/nus.svg
+- title: Meritorious Winner
+  org: The Mathematical Contest in Modeling (ICM)
+  date: 05/2024
+  logo: ./assets/img/logos/comap.svg
+- title: Outstanding Undergraduate Graduate
+  org: Shandong University
+  date: 01/2024
+  logo: ./assets/img/logos/sdu.svg
+- title: Second Prize (RMB 10,000)
+  org: 2023 Summer Intel oneAPI Campus Hackathon Competition
+  date: 11/2023
+  logo: ./assets/img/logos/intel.svg
+- title: Academic Scholarship
+  org: Shandong University
+  date: 10/2023, 10/2022
+  logo: ./assets/img/logos/sdu.svg
+- title: Specialty Scholarship
+  org: Shandong University
+  date: 10/2023, 10/2022
+  logo: ./assets/img/logos/sdu.svg
+- title: Second Prize (Top 0.66%)
+  org: The 12th National Student Market Research and Analysis Competition National Final
+  date: 05/2022
+  logo: ./assets/img/logos/cssc.png
+- title: Second Prize
+  org: 2021 Asia and Pacific Mathematical Contest in Modeling
+  date: 01/2021
+  logo: ./assets/img/logos/apmcm.png

@@ -1,0 +1,199 @@
+---
+layout: default
+page_id: home
+---
+{% assign img_base = '/' | relative_url %}
+
+<!-- ============ About ============ -->
+<section id="about" class="hero">
+  <div class="hero-main">
+    <h1 class="hero-name">{{ site.title }}{% if site.name_zh %} <span class="hero-name-zh" lang="zh-CN"><span class="hero-name-zh-glyphs">{% include name-zh.svg %}</span></span>{% endif %}</h1>
+
+    {% if site.roles %}
+    <div class="hero-roles">
+      {% for r in site.roles %}
+      <div class="hero-role">
+        <div class="hero-role-label">{{ r.label }}</div>
+        <div class="hero-role-org">{% if r.url %}<a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.org }}</a>{% else %}{{ r.org }}{% endif %}</div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="hero-bio">
+      <p>
+        I am a Ph.D. student in Computer Science at <a href="https://www.comp.nus.edu.sg/">School of Computing</a>, <a href="https://nus.edu.sg/">National University of Singapore</a>,
+        supervised by <a href="https://www.comp.nus.edu.sg/~leeml/">Prof. Mong-Li Lee</a> and <a href="https://www.comp.nus.edu.sg/~whsu/">Prof. Wynne Hsu</a>
+        at the <a href="https://ctic.nus.edu.sg/">Centre for Trusted Internet and Community (CTIC)</a>.
+        Before that, I obtained my Master of Computing (AI Specialization) from NUS and my Bachelor of Software Engineering from the
+        <a href="https://www.sc.sdu.edu.cn/">School of Software</a>, <a href="https://www.sdu.edu.cn/">Shandong University</a>.
+      </p>
+      <p>
+        My long-term goal is to build <b>Human-Centered AGI</b>, with current work on <b>unified multimodal models</b>, <b>agentic AI</b>, and <b>trustworthy AI</b>.
+        I am open to external collaborations on <b>Agentic AI</b> and <b>Unified Multimodal Models</b> — feel free to reach out!
+      </p>
+    </div>
+
+    <nav class="hero-links" aria-label="Contact and social profiles">
+      {% if site.email_address %}<a href="mailto:{{ site.email_address }}"><i class="ico ico-email fas fa-envelope"></i>Email</a>{% endif %}
+      {% if site.google_scholar %}<a href="{{ site.google_scholar }}" target="_blank" rel="noopener"><i class="ico ico-scholar fab fa-google-scholar"></i>Google Scholar</a>{% endif %}
+      {% if site.github_link %}<a href="{{ site.github_link }}" target="_blank" rel="noopener"><i class="ico ico-github fab fa-github"></i>GitHub</a>{% endif %}
+      {% if site.twitter %}<a href="{{ site.twitter }}" target="_blank" rel="noopener"><i class="ico ico-x fab fa-x-twitter"></i>X</a>{% endif %}
+      {% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener"><i class="ico ico-linkedin fab fa-linkedin-in"></i>LinkedIn</a>{% endif %}
+      {% if site.wechat_qr %}<a href="#" data-qr="{{ site.wechat_qr | remove_first: './' | prepend: '/' | relative_url }}" data-qr-title="WeChat"><i class="ico ico-wechat fab fa-weixin"></i>WeChat</a>{% endif %}
+      {% if site.rednote_link %}<a href="{{ site.rednote_link }}" target="_blank" rel="noopener"><i class="ico ico-rednote">小红书</i>RedNote</a>{% elsif site.rednote_qr %}<a href="#" data-qr="{{ site.rednote_qr | remove_first: './' | prepend: '/' | relative_url }}" data-qr-title="RedNote 小红书"><i class="ico ico-rednote">小红书</i>RedNote</a>{% endif %}
+      {% if site.cv_link %}<a href="{{ site.cv_link | remove_first: './' | prepend: '/' | relative_url }}" target="_blank" rel="noopener"><i class="ico ico-cv fas fa-file-lines"></i>CV</a>{% endif %}
+    </nav>
+
+    <details class="hero-more">
+      <summary>Research Vision</summary>
+      <div class="hero-more-body">
+        <p>I believe that the development of technology should always be human-centered, and my long-term research goal is to build <b>Human-Centered AGI</b>. To advance this vision, I focus on three interconnected aspects:</p>
+        <img src="{{ img_base }}assets/img/research_vision.png" alt="Research vision" loading="lazy">
+        <ul>
+          <li><b>Interaction</b>: Only with natural and intuitive multimodal interaction can AI truly align with human habits, providing personalized and collaborative experiences.</li>
+          <li><b>Cognition</b>: Only by understanding and simulating human cognitive mechanisms can AI better align with human ways of thinking and achieve genuine human–machine understanding.</li>
+          <li><b>Intelligence</b>: Only by enhancing the overall performance of reasoning and perception can AI demonstrate efficient and flexible abilities in complex and dynamic environments, better serving human needs.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  {% if site.avatar %}
+  <div class="hero-photo">
+    <img src="{{ site.avatar | remove_first: './' | prepend: '/' | relative_url }}" alt="{{ site.title }}">
+  </div>
+  {% endif %}
+</section>
+
+<!-- ============ News ============ -->
+<section id="news" class="section">
+  <h2 class="section-title">News</h2>
+  <div class="card news-card">
+    <ul class="news-list">
+      {% for n in site.data.news %}
+      <li><span class="news-date">{{ n.date }}</span><span class="news-text"><span class="news-emoji" aria-hidden="true">🎉</span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<!-- ============ Experience ============ -->
+{% comment %}
+  Dates are turned into month numbers (year*12 + month) so that each research
+  position can be placed under the education stage(s) it overlaps with.
+{% endcomment %}
+{% assign edu = site.data.experience.education %}
+<section id="experience" class="section">
+  <h2 class="section-title">Experience</h2>
+  <div class="card journey" style="--cols: {{ edu.size }}">
+
+    {% for e in edu %}
+    <div class="journey-edu{% if e.end == 'present' %} is-current{% endif %}" style="grid-column: {{ forloop.index }}; grid-row: 1;">
+      <div class="journey-logo-box"><img class="journey-logo{% if e.logo_wide %} is-wide{% endif %}" src="{{ e.logo | remove_first: './' | prepend: '/' | relative_url }}" alt=""></div>
+      <div class="journey-school">{% if e.url %}<a href="{{ e.url }}" target="_blank" rel="noopener">{{ e.school }}</a>{% else %}{{ e.school }}{% endif %}</div>
+      <div class="journey-degree">{{ e.degree }}</div>
+      <div class="journey-detail">{{ e.detail }}</div>
+      <div class="journey-period">{{ e.start | split: '-' | reverse | join: '/' }} – {% if e.end == 'present' %}Present{% else %}{{ e.end | split: '-' | reverse | join: '/' }}{% endif %}</div>
+    </div>
+    {% endfor %}
+
+    <div class="journey-axis" style="grid-row: 2;">
+      {% for e in edu %}<span class="journey-dot{% if e.end == 'present' %} is-current{% endif %}" style="grid-column: {{ forloop.index }};"></span>{% endfor %}
+    </div>
+
+    {% for p in site.data.experience.positions %}
+      {% assign ps = p.start | split: '-' %}{% assign p_start = ps[0] | times: 12 | plus: ps[1] %}
+      {% if p.end == 'present' %}{% assign p_end = 999999 %}{% else %}{% assign pe = p.end | split: '-' %}{% assign p_end = pe[0] | times: 12 | plus: pe[1] %}{% endif %}
+      {% assign col_a = 0 %}{% assign col_b = 0 %}
+      {% for e in edu %}
+        {% assign es = e.start | split: '-' %}{% assign e_start = es[0] | times: 12 | plus: es[1] %}
+        {% if e.end == 'present' %}{% assign e_end = 999999 %}{% else %}{% assign ee = e.end | split: '-' %}{% assign e_end = ee[0] | times: 12 | plus: ee[1] %}{% endif %}
+        {% if col_a == 0 and e_end >= p_start %}{% assign col_a = forloop.index %}{% endif %}
+        {% if e_start <= p_end %}{% assign col_b = forloop.index %}{% endif %}
+      {% endfor %}
+      {% if col_a == 0 %}{% assign col_a = edu.size %}{% endif %}
+      {% if col_b < col_a %}{% assign col_b = col_a %}{% endif %}
+    <div class="journey-pos" style="grid-column: {{ col_a }} / {{ col_b | plus: 1 }};">
+      <div class="journey-pos-head">
+        {% if p.logo %}<img class="journey-pos-logo{% if p.logo_wide %} is-wide{% endif %}" src="{{ p.logo | remove_first: './' | prepend: '/' | relative_url }}" alt="">{% endif %}
+        <div>
+          <div class="journey-org">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.org }}</a>{% else %}{{ p.org }}{% endif %}</div>
+          <div class="journey-role">{{ p.role }}</div>
+          <div class="journey-period">{{ p.start | split: '-' | reverse | join: '/' }} – {% if p.end == 'present' %}Present{% else %}{{ p.end | split: '-' | reverse | join: '/' }}{% endif %}</div>
+        </div>
+      </div>
+      <div class="journey-desc">{{ p.desc }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============ Selected Publications (first-author) ============ -->
+<section id="publications" class="section">
+  <div class="section-head">
+    <h2 class="section-title">Selected Publications</h2>
+    <a class="section-more" href="{{ '/publications/' | relative_url }}">Full list <i class="fas fa-arrow-right"></i></a>
+  </div>
+  <p class="section-note">First-author papers. * Equal contribution · # Corresponding author</p>
+  <div class="card pub-list">
+    {% assign firsts = site.data.publications.main | where: "first_author", true | sort: "home_order" %}
+    {% for pub in firsts %}
+      {% include pub_item.html pub=pub %}
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============ Awards ============ -->
+<section id="awards" class="section">
+  <h2 class="section-title">Awards</h2>
+  <div class="award-grid">
+    {% for a in site.data.awards %}
+    <div class="card award-card">
+      <div class="award-logo">{% if a.logo %}<img src="{{ a.logo | remove_first: './' | prepend: '/' | relative_url }}" alt="" loading="lazy">{% endif %}</div>
+      <div class="award-text">
+        <div class="award-title">{{ a.title }}</div>
+        <div class="award-org">{{ a.org }}</div>
+        <div class="award-date">{{ a.date }}</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============ Services ============ -->
+<section id="services" class="section">
+  <h2 class="section-title">Services</h2>
+  <div class="card svc-card">
+    {% for s in site.data.services %}
+    <div class="svc-row">
+      <div class="svc-role">{{ s.role }}</div>
+      <ul class="svc-items">
+        {% for it in s.items %}
+        <li>{% if it.url %}<a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.text }}</a>{% else %}{{ it.text }}{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============ Talks ============ -->
+<section id="talks" class="section">
+  <h2 class="section-title">Talks</h2>
+  <div class="card talk-card">
+    {% for t in site.data.talks %}
+    <div class="talk-row">
+      <div>
+        <div class="talk-title">{% if t.role %}<span class="talk-role talk-role-{{ t.role | downcase }}">{{ t.role }}</span>{% endif %}{% if t.url %}<a href="{{ t.url }}" target="_blank" rel="noopener">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</div>
+        <div class="talk-venue">{{ t.venue }}</div>
+      </div>
+      <div class="talk-date">{{ t.date }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="visitor-map">
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=myPD5OKAgfXdRB6pkiyTmdRK9RNPqrMX2-p4OyppMWI&cl=5297c7&w=a&t=tt&co=ffffff&cmo=e36c6c&cmn=72c282&ct=000000"></script>
+</div>
