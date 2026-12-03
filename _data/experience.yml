@@ -31,14 +31,14 @@ positions:
     logo: ./assets/img/logos/ctic.png
     logo_wide: true
     url: https://ctic.nus.edu.sg/
-    role: Research Assistant
+    role: Research Intern
     start: 2024-12
     end: present
     desc: Centre for Trusted Internet and Community. Advised by Prof. Mong-Li Lee and Prof. Wynne Hsu.
   - org: IGIP Lab, SDU
     logo: ./assets/img/logos/igip.svg
     url: https://igiplab.com/
-    role: Research Assistant
+    role: Research Intern
     start: 2022-10
     end: 2024-06
     desc: Intelligent Graphics & Image Processing Lab. Advised by Prof. Yiran Shen.
