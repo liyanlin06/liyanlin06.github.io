@@ -71,6 +71,37 @@
     });
   }
 
+  // GitHub star counts on Code buttons (cached for an hour; hidden if GitHub can't be reached)
+  var starBtns = document.querySelectorAll('.pub-btn[data-repo]');
+  if (starBtns.length && window.fetch) {
+    var CACHE_KEY = 'ghStars', TTL = 3600 * 1000, cache = {};
+    try { cache = JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; } catch (e) {}
+    var fmt = function (n) { return n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '') + 'k' : String(n); };
+    var show = function (repo, n) {
+      starBtns.forEach(function (b) {
+        if (b.dataset.repo.toLowerCase() !== repo.toLowerCase()) return;
+        var box = b.querySelector('.pub-stars');
+        box.querySelector('.pub-stars-n').textContent = fmt(n);
+        box.hidden = false;
+        b.title = n + ' GitHub stars';
+      });
+    };
+    var repos = {};
+    starBtns.forEach(function (b) { repos[b.dataset.repo] = true; });
+    Object.keys(repos).forEach(function (repo) {
+      var hit = cache[repo];
+      if (hit && Date.now() - hit.t < TTL) { show(repo, hit.n); return; }
+      fetch('https://api.github.com/repos/' + repo)
+        .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+        .then(function (d) {
+          show(repo, d.stargazers_count);
+          cache[repo] = { n: d.stargazers_count, t: Date.now() };
+          try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) {}
+        })
+        .catch(function () { if (hit) show(repo, hit.n); });
+    });
+  }
+
   // WeChat / RedNote QR pop-up
   var modal = document.getElementById('qr-modal');
   if (modal) {

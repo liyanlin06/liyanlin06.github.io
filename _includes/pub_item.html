@@ -13,12 +13,18 @@
     <div class="pub-authors">{{ pub.authors }}</div>
     <div class="pub-meta">
       {% if pub.venue %}<span class="pub-venue">{{ pub.venue }}</span>{% endif %}
-      {% if pub.award %}<span class="pub-award">{{ pub.award }}</span>{% endif %}
       {% if pub.pdf %}<a class="pub-btn" href="{{ pub.pdf }}" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i>PDF</a>{% endif %}
-      {% if pub.code %}<a class="pub-btn" href="{{ pub.code }}" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>{% endif %}
+      {% if pub.code %}{% assign gh = "" %}{% if pub.show_stars and pub.code contains "github.com/" %}{% assign gh_parts = pub.code | split: "github.com/" | last | split: "/" %}{% assign gh = gh_parts[0] | append: "/" | append: gh_parts[1] %}{% endif %}<a class="pub-btn" href="{{ pub.code }}" target="_blank" rel="noopener"{% if gh != "" %} data-repo="{{ gh }}"{% endif %}><i class="fab fa-github"></i>Code{% if gh != "" %}<span class="pub-stars" hidden><i class="fas fa-star" aria-hidden="true"></i><span class="pub-stars-n"></span></span>{% endif %}</a>{% endif %}
       {% if pub.page %}<a class="pub-btn" href="{{ pub.page }}" target="_blank" rel="noopener"><i class="fas fa-globe"></i>Page</a>{% endif %}
       {% if pub.bibtex %}<a class="pub-btn" href="{{ pub.bibtex }}" target="_blank" rel="noopener"><i class="fas fa-quote-right"></i>BibTeX</a>{% endif %}
+      {% unless pub.award or pub.featured %}{% if pub.topic %}<span class="pub-topic">{{ pub.topic }}</span>{% endif %}{% endunless %}
+    </div>
+    {% if pub.award or pub.featured %}{% comment %} topic sits on this last line {% endcomment %}
+    <div class="pub-highlights">
+      {% if pub.award %}<span class="pub-award">{{ pub.award }}</span>{% endif %}
+      {% if pub.featured %}<a class="pub-featured" href="{{ pub.featured.url }}" target="_blank" rel="noopener"><i class="fab fa-x-twitter" aria-hidden="true"></i>{{ pub.featured.label }}</a>{% endif %}
       {% if pub.topic %}<span class="pub-topic">{{ pub.topic }}</span>{% endif %}
     </div>
+    {% endif %}
   </div>
 </article>

@@ -242,6 +242,10 @@ img { max-width: 100%; }
 .pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 8px; font-size: 18px; }
 .pub-venue { color: var(--venue); font-weight: 700; }
 .pub-award { color: var(--hot); font-weight: 700; }
+.pub-highlights { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin-top: 6px; font-size: 18px; }
+.pub-featured { display: inline-flex; align-items: center; gap: 5px; color: var(--hot); font-weight: 700; }
+.pub-featured i { font-size: 14px; }
+.pub-featured:hover { text-decoration: underline; }
 .pub-btn {
   display: inline-flex; align-items: center; gap: 5px;
   padding: 1px 9px; border: 1px solid var(--text); border-radius: 4px;
@@ -251,6 +255,14 @@ img { max-width: 100%; }
 .pub-btn i { font-size: 13px; }
 .pub-btn .fa-file-pdf { color: #d32f2f; }
 .pub-btn:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+/* GitHub star count inside the Code button (filled in by site.js) */
+.pub-stars {
+  display: inline-flex; align-items: center; gap: 4px;
+  margin-left: 4px; padding-left: 8px; border-left: 1px solid currentColor;
+  font-variant-numeric: tabular-nums;
+}
+.pub-stars[hidden] { display: none; }
+.pub-stars .fa-star { color: #e3a008; font-size: 12px; }
 @media (prefers-color-scheme: dark) { .pub-btn { background: transparent; } }
 .pub-topic { margin-left: auto; font-family: var(--serif-italic); font-style: italic; color: var(--accent); font-size: 18px; }
 

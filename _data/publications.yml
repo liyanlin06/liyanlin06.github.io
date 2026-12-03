@@ -51,6 +51,7 @@ main:
     conference: arXiv, 2026
     pdf: https://arxiv.org/abs/2610.29677
     code: https://github.com/Physical2RSI/Awesome-Physical2RSI
+    show_stars: true   # show the GitHub star count on the Code button
     page: https://physical2rsi.github.io/
     image: ./assets/img/publications_img/physical2rsi.webp
     topic: Physical AI Agents
@@ -65,6 +66,7 @@ main:
     conference: arXiv, 2026
     pdf: https://arxiv.org/abs/2610.27049
     code: https://github.com/Vitron-LLM/VitronEdit-Code
+    show_stars: true   # show the GitHub star count on the Code button
     page: https://vitron-llm.github.io/VitronEdit/
     image: ./assets/img/publications_img/vitronedit.png
     first_author: true
@@ -78,9 +80,13 @@ main:
     venue: arXiv 2026
     venue_group: Preprint
     award: "HF Daily Paper #1"
+    featured:
+      label: PR by AK
+      url: https://x.com/_akhaliq/status/2105431737262350346
     conference: arXiv, 2026
     pdf: https://arxiv.org/abs/2609.31847
     code: https://github.com/any2any-mllm/Omni-IO-Skill
+    show_stars: true   # show the GitHub star count on the Code button
     image: ./assets/img/publications_img/omni-io-skills.png
     first_author: true
     star: true
@@ -96,6 +102,7 @@ main:
     conference: arXiv, 2026
     pdf: https://arxiv.org/abs/2609.16679
     code: https://github.com/Eurekaleo/awesome-ai-for-games
+    show_stars: true   # show the GitHub star count on the Code button
     page: https://eurekaleo.github.io/awesome-ai-for-games/
     image: ./assets/img/publications_img/ai4game.png
     topic: AI for Games
@@ -123,6 +130,7 @@ main:
     conference: The IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2026. <strong>(CCF-A)</strong>
     pdf: https://arxiv.org/abs/2603.05075
     code: https://github.com/liyanlin06/UniM
+    show_stars: true   # show the GitHub star count on the Code button
     page: https://any2any-mllm.github.io/unim/
     image: ./assets/img/publications_img/UniM.png
     first_author: true
