@@ -1,5 +1,9 @@
 # Newest first. `text` supports Markdown (**bold**, [link](url)). If a text starts with * (e.g. **bold**), wrap the whole text in "double quotes".
 - date: 12/2026
+  text: "**[ARC-AGI-3D](https://arxiv.org/abs/2612.28817)** is released on arXiv."
+- date: 12/2026
+  text: "**[From Tasks to Projects](https://arxiv.org/abs/2612.21569)** is released on arXiv."
+- date: 12/2026
   text: "I am happy to get **StepThesis** funding by **[StepFun](https://www.stepfun.com/)**."
 - date: 11/2026
   text: "**[AAAWorld](https://arxiv.org/abs/2611.38800)** is released on arXiv and ranked **#1 on Hugging Face Daily Papers**!"

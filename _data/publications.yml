@@ -17,6 +17,33 @@
 # ---------------------------------------------------------------
 
 main:
+  - title: "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
+    short: ARC-AGI-3D
+    date: "2026-12-17"
+    authors: Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, <strong>Yanlin Li</strong>, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou
+    venue: arXiv 2026
+    venue_group: Preprint
+    conference: arXiv, 2026
+    pdf: https://arxiv.org/abs/2612.28817
+    page: https://www.cardinal-agi.com/benchmark/arc-agi-3d
+    image: ./assets/img/publications_img/arc-agi-3d.jpg
+    topic: Agentic AI
+
+  - title: "From Tasks to Projects: Long-Horizon Software Engineering Agents"
+    short: LongHorizonSWE
+    home_order: 3
+    date: "2026-12-14"
+    authors: <strong>Yanlin Li</strong>, Tianjie Ju, Kaixin Li, Yuchen Tian, Shidong Cao, Zhiyong Huang, Yanyu Chen, Xiangru Jian, Yan Yang, Pengfei Zhou, Meng Luo, Ziyang Luo, Hongzhan Lin
+    venue: arXiv 2026
+    venue_group: Preprint
+    conference: arXiv, 2026
+    pdf: https://arxiv.org/abs/2612.21569
+    code: https://github.com/LongHorizonSWE/Awesome-LongHorizonSWE
+    page: https://longhorizonswe.github.io/
+    image: ./assets/img/publications_img/longhorizonswe.jpg
+    first_author: true
+    topic: Agentic AI
+
   - title: "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?"
     short: AAAWorld
     date: "2026-11-28"
@@ -43,7 +70,7 @@ main:
     code: https://github.com/PhysicalWorldAgent/Awesome-PhysicalWorldAgent
     page: https://physicalworldagent.github.io
     image: ./assets/img/publications_img/physworld.jpg
-    topic: Physical AI Agents
+    topic: Agentic AI
   - title: "Toward Recursive Self-Improvement in Physical AI"
     short: Physical2RSI
     date: "2026-10"
@@ -56,11 +83,11 @@ main:
     show_stars: true   # show the GitHub star count on the Code button
     page: https://physical2rsi.github.io/
     image: ./assets/img/publications_img/physical2rsi.webp
-    topic: Physical AI Agents
+    topic: Agentic AI
 
   - title: "VitronEdit: Universal Visual Editing across Images, Videos, and 3D Scenes"
     short: VitronEdit
-    home_order: 3
+    home_order: 4
     date: "2026-10"
     authors: Jing Wang*, <strong>Yanlin Li</strong>*, Mong-Li Lee, Wynne Hsu, Shengqiong Wu#, Hao Fei#
     venue: arXiv 2026
@@ -111,7 +138,7 @@ main:
 
   - title: "MIST: Towards Multi-dimensional Implicit Bias Evaluation of LLMs for Theory of Mind"
     short: MIST
-    home_order: 4
+    home_order: 5
     date: "2026-04"
     authors: <strong>Yanlin Li</strong>, Hao Liu, Huimin Liu, Kun Wang, Yinwei Wei, Yupeng Hu#
     venue: CogSci 2026
@@ -164,7 +191,7 @@ main:
 
   - title: "KD-Eye: Lightweight Pupil Segmentation For Eye Tracking on VR Headsets via Knowledge Distillation"
     short: KD-Eye
-    home_order: 5
+    home_order: 6
     date: "2024-05"
     authors: <strong>Yanlin Li</strong>, Ning Chen, Guangrong Zhao, Yiran Shen#
     venue: WASA 2024
