@@ -20,7 +20,7 @@ main:
   - title: "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
     short: ARC-AGI-3D
     date: "2026-12-17"
-    authors: Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, <strong>Yanlin Li</strong>, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou
+    authors: Haoyuan Chen*, Shuo Liang*, Hexin Wang*, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, <strong>Yanlin Li</strong>, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao#, Lei Wang#, Jun Cheng, Pengfei Zhou#
     venue: arXiv 2026
     venue_group: Preprint
     conference: arXiv, 2026
@@ -33,7 +33,7 @@ main:
     short: LongHorizonSWE
     home_order: 3
     date: "2026-12-14"
-    authors: <strong>Yanlin Li</strong>, Tianjie Ju, Kaixin Li, Yuchen Tian, Shidong Cao, Zhiyong Huang, Yanyu Chen, Xiangru Jian, Yan Yang, Pengfei Zhou, Meng Luo, Ziyang Luo, Hongzhan Lin
+    authors: <strong>Yanlin Li</strong>, Tianjie Ju, Kaixin Li, Yuchen Tian, Shidong Cao, Zhiyong Huang, Yanyu Chen, Xiangru Jian, Yan Yang, Pengfei Zhou, Meng Luo, Ziyang Luo, Hongzhan Lin#
     venue: arXiv 2026
     venue_group: Preprint
     conference: arXiv, 2026
