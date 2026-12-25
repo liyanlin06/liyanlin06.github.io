@@ -25,11 +25,9 @@ google_scholar: https://scholar.google.com/citations?user=YOcLsPMAAAAJ&hl=en
 cv_link: ./assets/files/CV20261203.pdf
 github_link: https://github.com/liyanlin06/
 twitter: https://x.com/Yanlin_Li06
-# QR codes: shown in a pop-up when the WeChat / RedNote button is clicked.
+# QR codes: shown in a pop-up when the WeChat button is clicked.
 # Put the images in assets/img/qr/ and uncomment the lines.
 wechat_qr: ./assets/img/qr/wechat.jpg
-rednote_qr: ./assets/img/qr/rednote.jpg
-rednote_link: https://www.xiaohongshu.com/user/profile/61cedc37000000001f03eb5c   # if set, RedNote opens this page directly instead of the QR pop-up
 # linkedin: https://www.linkedin.cn/in/yanlin-li-2b411826b/
 
 # Images
