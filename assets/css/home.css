@@ -154,7 +154,7 @@ img { max-width: 100%; }
 }
 /* link to the research series: small logo and the four letter colours of its wordmark */
 .series { white-space: nowrap; font-weight: 700; }
-.series img { width: 1.4em; height: 1.4em; border-radius: 50%; vertical-align: -0.36em; margin: 0 5px 0 1px; box-shadow: 0 0 0 1px var(--card-border); }
+.series img { width: 2em; height: 2em; border-radius: 50%; vertical-align: middle; margin: -0.5em 5px -0.4em 1px; }
 .series .s1 { color: #1f78a4; } .series .s2 { color: #7658b0; } .series .s3 { color: #c94b16; } .series .s4 { color: #9a7400; }
 @media (prefers-color-scheme: dark) {
   .series .s1 { color: #7cb8f2; } .series .s2 { color: #b7a2f3; } .series .s3 { color: #ff9a75; } .series .s4 { color: #f0d050; }
