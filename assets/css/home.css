@@ -152,19 +152,13 @@ img { max-width: 100%; }
   width: 180px; aspect-ratio: 3 / 4; object-fit: cover;
   border-radius: 10px; display: block; box-shadow: var(--shadow);
 }
-.hero-more { margin-top: 12px; }
-.hero-more summary {
-  cursor: pointer; list-style: none; display: inline-block;
-  font-size: 16px; letter-spacing: 0.08em; text-transform: uppercase;
-  color: var(--muted); font-weight: 600;
+/* link to the research series: small logo and the four letter colours of its wordmark */
+.series { white-space: nowrap; font-weight: 700; }
+.series img { width: 1.4em; height: 1.4em; border-radius: 50%; vertical-align: -0.36em; margin: 0 5px 0 1px; box-shadow: 0 0 0 1px var(--card-border); }
+.series .s1 { color: #1f78a4; } .series .s2 { color: #7658b0; } .series .s3 { color: #c94b16; } .series .s4 { color: #9a7400; }
+@media (prefers-color-scheme: dark) {
+  .series .s1 { color: #7cb8f2; } .series .s2 { color: #b7a2f3; } .series .s3 { color: #ff9a75; } .series .s4 { color: #f0d050; }
 }
-.hero-more summary::-webkit-details-marker { display: none; }
-.hero-more summary::before { content: "›"; display: inline-block; margin-right: 8px; transition: transform .2s; font-size: 17px; }
-.hero-more[open] summary::before { transform: rotate(90deg); }
-.hero-more-body { margin-top: 12px; padding: 14px 16px; border-left: 3px solid var(--accent-soft); }
-.hero-more-body img { display: block; width: 100%; max-width: 560px; margin: 8px auto 12px; border-radius: 8px; }
-.hero-more-body ul { padding-left: 20px; margin: 0; }
-.hero-more-body li { margin-bottom: 6px; }
 
 /* ---------------- News ---------------- */
 .news-card { padding: 6px 6px 6px 0; }

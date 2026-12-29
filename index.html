@@ -30,6 +30,7 @@ page_id: home
       </p>
       <p>
         My long-term goal is to build <b>Human-Centered AGI</b>, with current work on <b>unified multimodal models</b>, <b>agentic AI</b>, and <b>trustworthy AI</b>.
+        My work on omni-modal understanding and generation forms the <a class="series" href="https://omni-galaxies.github.io/"><img src="{{ img_base }}assets/img/logos/omni-galaxies.png" width="24" height="24" alt=""><span class="s1">O</span><span class="s2">m</span><span class="s3">n</span><span class="s4">i</span>-Galaxies</a> series.
         I am open to external collaborations on <b>Agentic AI</b> and <b>Unified Multimodal Models</b> — feel free to reach out!
       </p>
     </div>
@@ -44,19 +45,6 @@ page_id: home
       {% if site.rednote_link %}<a href="{{ site.rednote_link }}" target="_blank" rel="noopener"><i class="ico ico-rednote">小红书</i>RedNote</a>{% elsif site.rednote_qr %}<a href="#" data-qr="{{ site.rednote_qr | remove_first: './' | prepend: '/' | relative_url }}" data-qr-title="RedNote 小红书"><i class="ico ico-rednote">小红书</i>RedNote</a>{% endif %}
       {% if site.cv_link %}<a href="{{ site.cv_link | remove_first: './' | prepend: '/' | relative_url }}" target="_blank" rel="noopener"><i class="ico ico-cv fas fa-file-lines"></i>CV</a>{% endif %}
     </nav>
-
-    <details class="hero-more">
-      <summary>Research Vision</summary>
-      <div class="hero-more-body">
-        <p>I believe that the development of technology should always be human-centered, and my long-term research goal is to build <b>Human-Centered AGI</b>. To advance this vision, I focus on three interconnected aspects:</p>
-        <img src="{{ img_base }}assets/img/research_vision.png" alt="Research vision" loading="lazy">
-        <ul>
-          <li><b>Interaction</b>: Only with natural and intuitive multimodal interaction can AI truly align with human habits, providing personalized and collaborative experiences.</li>
-          <li><b>Cognition</b>: Only by understanding and simulating human cognitive mechanisms can AI better align with human ways of thinking and achieve genuine human–machine understanding.</li>
-          <li><b>Intelligence</b>: Only by enhancing the overall performance of reasoning and perception can AI demonstrate efficient and flexible abilities in complex and dynamic environments, better serving human needs.</li>
-        </ul>
-      </div>
-    </details>
   </div>
 
   {% if site.avatar %}
