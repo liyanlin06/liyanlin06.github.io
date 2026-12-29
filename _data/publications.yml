@@ -158,9 +158,9 @@ main:
     venue_group: CVPR
     conference: The IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2026. <strong>(CCF-A)</strong>
     pdf: https://arxiv.org/abs/2603.05075
-    code: https://github.com/liyanlin06/UniM
+    code: https://github.com/Omni-Galaxies/UniM
     show_stars: true   # show the GitHub star count on the Code button
-    page: https://any2any-mllm.github.io/unim/
+    page: https://Omni-Galaxies.github.io/UniM/
     image: ./assets/img/publications_img/UniM.png
     first_author: true
     star: true
