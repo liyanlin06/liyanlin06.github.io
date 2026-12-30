@@ -116,6 +116,7 @@ main:
     pdf: https://arxiv.org/abs/2609.31847
     code: https://github.com/any2any-mllm/Omni-IO-Skill
     show_stars: true   # show the GitHub star count on the Code button
+    page: https://omni-galaxies.github.io/Omni-IO-Skills/
     image: ./assets/img/publications_img/omni-io-skills.png
     first_author: true
     star: true
