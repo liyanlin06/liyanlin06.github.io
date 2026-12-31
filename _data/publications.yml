@@ -17,6 +17,22 @@
 # ---------------------------------------------------------------
 
 main:
+  - title: "Compiling Omni-Modality via Unified Programmatic Representation"
+    short: UniPR
+    home_order: 1
+    date: "2026-12-30"
+    authors: <strong>Yanlin Li</strong>, Hongzhan Lin#, Meng Luo, Mong-Li Lee, Wynne Hsu
+    venue: arXiv 2026
+    venue_group: Preprint
+    conference: arXiv, 2026
+    pdf: https://arxiv.org/abs/2612.48314
+    code: https://github.com/Omni-Galaxies/UniPR
+    page: https://omni-galaxies.github.io/UniPR/
+    image: ./assets/img/publications_img/unipr.webp
+    first_author: true
+    star: true
+    topic: Unified Multimodal Models
+
   - title: "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
     short: ARC-AGI-3D
     date: "2026-12-17"
@@ -31,7 +47,7 @@ main:
 
   - title: "From Tasks to Projects: Long-Horizon Software Engineering Agents"
     short: LongHorizonSWE
-    home_order: 3
+    home_order: 4
     date: "2026-12-14"
     authors: <strong>Yanlin Li</strong>, Tianjie Ju, Kaixin Li, Yuchen Tian, Shidong Cao, Zhiyong Huang, Yanyu Chen, Xiangru Jian, Yan Yang, Pengfei Zhou, Meng Luo, Ziyang Luo, Hongzhan Lin#
     venue: arXiv 2026
@@ -87,7 +103,7 @@ main:
 
   - title: "VitronEdit: Universal Visual Editing across Images, Videos, and 3D Scenes"
     short: VitronEdit
-    home_order: 4
+    home_order: 5
     date: "2026-10"
     authors: Jing Wang*, <strong>Yanlin Li</strong>*, Mong-Li Lee, Wynne Hsu, Shengqiong Wu#, Hao Fei#
     venue: arXiv 2026
@@ -103,7 +119,7 @@ main:
 
   - title: "Omni-IO Skills: Harnessing Your Agent Omni-Native"
     short: Omni-IO Skills
-    home_order: 1
+    home_order: 2
     date: "2026-09"
     authors: <strong>Yanlin Li</strong>, Mingyang Hao, Shengqiong Wu, Hao Fei#, Mong-Li Lee, Wynne Hsu
     venue: arXiv 2026
@@ -139,7 +155,7 @@ main:
 
   - title: "MIST: Towards Multi-dimensional Implicit Bias Evaluation of LLMs for Theory of Mind"
     short: MIST
-    home_order: 5
+    home_order: 6
     date: "2026-04"
     authors: <strong>Yanlin Li</strong>, Hao Liu, Huimin Liu, Kun Wang, Yinwei Wei, Yupeng Hu#
     venue: CogSci 2026
@@ -152,7 +168,7 @@ main:
 
   - title: "UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark"
     short: UniM
-    home_order: 2
+    home_order: 3
     date: "2026-03"
     authors: <strong>Yanlin Li</strong>, Minghui Guo, Kaiwen Zhang, Shize Zhang, Yiran Zhao, Haodong Li, Congyue Zhou, Weijie Zheng, Yushen Yan, Shengqiong Wu, Wei Ji, Lei Cui, Furu Wei, Hao Fei#, Mong-Li Lee, Wynne Hsu
     venue: CVPR 2026
@@ -192,7 +208,7 @@ main:
 
   - title: "KD-Eye: Lightweight Pupil Segmentation For Eye Tracking on VR Headsets via Knowledge Distillation"
     short: KD-Eye
-    home_order: 6
+    home_order: 7
     date: "2024-05"
     authors: <strong>Yanlin Li</strong>, Ning Chen, Guangrong Zhao, Yiran Shen#
     venue: WASA 2024
